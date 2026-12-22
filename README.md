@@ -62,3 +62,4 @@ Learn the patchbay before the presets. Set your first LFO to a slow rate and low
 Image Line Sakura is developed and sold by Image Line Software. This page is an independent overview written for Windows users and is not affiliated with or endorsed by the vendor. Check the official product page for the current build.
 
 <!-- m:d87506a757 -->
+
